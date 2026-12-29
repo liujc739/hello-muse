@@ -15,3 +15,4 @@ Humans develop programs, AI optimizes programs, and Muse serves as the applicati
 1. Shayne 在 Issue 里记下想法，或直接在聊天里交代
 2. Muse 通过连接器写代码、推文件、开 PR
 3. Shayne 验收后合并
+4. PERFECT
